@@ -138,6 +138,8 @@ Add your images to the `images/` folder and update the file names below.
 ![Predicted vs actual](images/predicted_vs_actual.png)
 ![Robustness graphs](images/robustness.png)
 ![Gradio demo](images/demo.png)
+![Decision tree](images/tree.png)
+![Feature importance](images/feature_importance.png)
 
 ## Limitations
 
