@@ -7,8 +7,8 @@ A machine learning project that predicts how many operating cycles a jet engine 
 ## Links
 
 - YouTube demo: _add link_
-- Medium article: _add link_
-- DEV.to article: _add link_
+- Medium article: https://medium.com/@adanmehdi62/i-built-a-model-that-predicts-how-long-a-jet-engine-has-left-then-broke-its-sensors-1e02b6840a1e
+- DEV.to article: https://dev.to/adan_mehdi/predicting-jet-engine-life-with-a-decision-tree-fh7
 
 ## Problem Statement
 
