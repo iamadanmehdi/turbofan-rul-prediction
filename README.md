@@ -76,7 +76,7 @@ and change the `data` path in the notebook to the folder that holds the three fi
 
 ## How to Run
 
-Run the notebook cells from top to bottom:
+Run the notebook cells from top to bottom
 
 1. Load the data and calculate RUL
 2. Remove flat sensors and add rolling-average features
@@ -133,7 +133,6 @@ Findings:
 
 ### Screenshots
 
-Add your images to the `images/` folder and update the file names below.
 
 ![Predicted vs actual](images/predicted_vs_actual.png)
 ![Robustness graphs](images/robustness.png)
